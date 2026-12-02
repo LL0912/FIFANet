@@ -1,0 +1,3 @@
+from .ISTD_trainer_compare import ISTDTrainer_compare
+from .ISTD_trainer_ours import ISTDTrainer_ours
+from .build_trainer import build_trainer
